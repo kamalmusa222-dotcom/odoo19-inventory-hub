@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="stock_adv_aging_report_list" model="ir.ui.view">
+        <field name="name">stock.adv.aging.report.list</field>
+        <field name="model">stock.adv.aging.report</field>
+        <field name="arch" type="xml">
+            <list string="Stock Aging" create="0" edit="0" delete="0" decoration-danger="is_dead">
+                <field name="product_id"/>
+                <field name="categ_id" optional="hide"/>
+                <field name="warehouse_id" optional="show" groups="stock.group_stock_multi_warehouses"/>
+                <field name="location_id" optional="show" groups="stock.group_stock_multi_locations"/>
+                <field name="lot_id" optional="show" groups="stock.group_production_lot"/>
+                <field name="company_id" groups="base.group_multi_company" optional="hide"/>
+                <field name="currency_id" column_invisible="1"/>
+                <field name="in_date"/>
+                <field name="age_days"/>
+                <field name="age_bucket" widget="badge"/>
+                <field name="quantity" sum="Total"/>
+                <field name="stock_value" sum="Total"/>
+                <field name="last_out_date" optional="show"/>
+                <field name="days_since_out" optional="show"/>
+                <field name="is_dead" optional="show"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="stock_adv_aging_report_pivot" model="ir.ui.view">
+        <field name="name">stock.adv.aging.report.pivot</field>
+        <field name="model">stock.adv.aging.report</field>
+        <field name="arch" type="xml">
+            <pivot string="Stock Aging">
+                <field name="categ_id" type="row"/>
+                <field name="age_bucket" type="col"/>
+                <field name="stock_value" type="measure"/>
+            </pivot>
+        </field>
+    </record>
+
+    <record id="stock_adv_aging_report_graph" model="ir.ui.view">
+        <field name="name">stock.adv.aging.report.graph</field>
+        <field name="model">stock.adv.aging.report</field>
+        <field name="arch" type="xml">
+            <graph string="Stock Value by Age" type="bar">
+                <field name="age_bucket"/>
+                <field name="stock_value" type="measure"/>
+            </graph>
+        </field>
+    </record>
+
+    <record id="stock_adv_aging_report_search" model="ir.ui.view">
+        <field name="name">stock.adv.aging.report.search</field>
+        <field name="model">stock.adv.aging.report</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="product_id"/>
+                <field name="categ_id"/>
+                <field name="warehouse_id"/>
+                <field name="location_id"/>
+                <field name="lot_id"/>
+                <filter name="dead" string="Dead Stock" domain="[('is_dead', '=', True)]"/>
+                <filter name="older_90" string="Older than 90 days" domain="[('age_days', '&gt;', 90)]"/>
+                <filter name="older_365" string="Older than 1 year" domain="[('age_days', '&gt;', 365)]"/>
+                <group>
+                    <filter name="group_bucket" string="Age" context="{'group_by': 'age_bucket'}"/>
+                    <filter name="group_categ" string="Category" context="{'group_by': 'categ_id'}"/>
+                    <filter name="group_warehouse" string="Warehouse" context="{'group_by': 'warehouse_id'}"/>
+                    <filter name="group_product" string="Product" context="{'group_by': 'product_id'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_stock_adv_aging_report" model="ir.actions.act_window">
+        <field name="name">Stock Aging</field>
+        <field name="res_model">stock.adv.aging.report</field>
+        <field name="view_mode">graph,pivot,list</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_empty_folder">No stock on hand</p>
+        </field>
+    </record>
+    <record id="action_stock_adv_dead_stock" model="ir.actions.act_window">
+        <field name="name">Dead Stock</field>
+        <field name="res_model">stock.adv.aging.report</field>
+        <field name="view_mode">list,pivot,graph</field>
+        <field name="context">{'search_default_dead': 1}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">No dead stock</p>
+            <p>Stock is flagged when nothing left its warehouse for longer than the period in Inventory settings.</p>
+        </field>
+    </record>
+</odoo>

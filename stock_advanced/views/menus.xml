@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Stand-alone app: the hub is its landing page; employees see only Requests -->
+    <menuitem id="menu_stock_adv_root" name="Inventory Hub" sequence="31"
+              web_icon="stock_advanced,static/description/icon.png" action="action_stock_adv_dashboard"
+              groups="base.group_user"/>
+    <menuitem id="menu_stock_adv_dashboard" name="Dashboard" parent="menu_stock_adv_root" sequence="1"
+              action="action_stock_adv_dashboard"/>
+
+    <menuitem id="menu_stock_adv_requests" name="Requests" parent="menu_stock_adv_root" sequence="10"/>
+    <menuitem id="menu_stock_adv_request_my" name="My Requests" parent="menu_stock_adv_requests" sequence="1"
+              action="action_stock_adv_request_my"/>
+    <menuitem id="menu_stock_adv_request_to_approve" name="To Approve" parent="menu_stock_adv_requests" sequence="2"
+              action="action_stock_adv_request_to_approve" groups="stock.group_stock_manager"/>
+    <menuitem id="menu_stock_adv_request_all" name="All Requests" parent="menu_stock_adv_requests" sequence="3"
+              action="action_stock_adv_request" groups="stock.group_stock_user"/>
+
+    <menuitem id="menu_stock_adv_planning" name="Planning" parent="menu_stock_adv_root" sequence="20"
+              groups="stock.group_stock_user"/>
+    <menuitem id="menu_stock_adv_forecast" name="Demand Forecast" parent="menu_stock_adv_planning" sequence="1"
+              action="action_stock_adv_forecast"/>
+    <menuitem id="menu_stock_adv_forecast_wizard" name="Recompute Forecast" parent="menu_stock_adv_planning" sequence="2"
+              action="action_stock_adv_forecast_wizard"/>
+    <menuitem id="menu_stock_adv_abc" name="ABC / XYZ Analysis" parent="menu_stock_adv_planning" sequence="3"
+              action="action_stock_adv_product_abc"/>
+    <menuitem id="menu_stock_adv_classify" name="Run Classification" parent="menu_stock_adv_planning" sequence="4"
+              action="action_stock_adv_classify_wizard" groups="stock.group_stock_manager"/>
+
+    <menuitem id="menu_stock_adv_counting" name="Counting" parent="menu_stock_adv_root" sequence="30"
+              groups="stock.group_stock_user"/>
+    <menuitem id="menu_stock_adv_count" name="Count Sessions" parent="menu_stock_adv_counting" sequence="1"
+              action="action_stock_adv_count"/>
+    <menuitem id="menu_stock_adv_cycle_plan" name="Cycle Count Plans" parent="menu_stock_adv_counting" sequence="2"
+              action="action_stock_adv_cycle_plan"/>
+
+    <menuitem id="menu_stock_adv_analysis" name="Analysis" parent="menu_stock_adv_root" sequence="40"
+              groups="stock.group_stock_user"/>
+    <menuitem id="menu_stock_adv_aging" name="Stock Aging" parent="menu_stock_adv_analysis" sequence="1"
+              action="action_stock_adv_aging_report"/>
+    <menuitem id="menu_stock_adv_dead" name="Dead Stock" parent="menu_stock_adv_analysis" sequence="2"
+              action="action_stock_adv_dead_stock"/>
+
+    <!-- Shortcuts inside the standard Inventory app -->
+    <menuitem id="menu_stock_adv_inventory_hub" name="Inventory Hub" parent="stock.menu_stock_root" sequence="0"
+              action="action_stock_adv_dashboard" groups="stock.group_stock_user"/>
+    <menuitem id="menu_stock_adv_inventory_count" name="Cycle Counts" parent="stock.menu_stock_adjustments" sequence="20"
+              action="action_stock_adv_count" groups="stock.group_stock_user"/>
+    <menuitem id="menu_stock_adv_inventory_request" name="Stock Requests" parent="stock.menu_stock_transfers" sequence="50"
+              action="action_stock_adv_request" groups="stock.group_stock_user"/>
+</odoo>

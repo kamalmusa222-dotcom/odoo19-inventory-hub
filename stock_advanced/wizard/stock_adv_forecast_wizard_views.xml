@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="stock_adv_forecast_wizard_form" model="ir.ui.view">
+        <field name="name">stock.adv.forecast.wizard.form</field>
+        <field name="model">stock.adv.forecast.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Compute Demand Forecast">
+                <div class="alert alert-info" role="status">
+                    Usage is averaged over the demand history set in Inventory settings. Lead time comes from the
+                    product's first vendor, or the default lead time. The forecast is also rebuilt every night.
+                </div>
+                <group>
+                    <field name="warehouse_ids" widget="many2many_tags" options="{'no_create': True}"/>
+                    <field name="categ_ids" widget="many2many_tags" options="{'no_create': True}"/>
+                </group>
+                <footer>
+                    <button name="action_compute" type="object" string="Compute" class="btn-primary"/>
+                    <button special="cancel" string="Cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_stock_adv_forecast_wizard" model="ir.actions.act_window">
+        <field name="name">Compute Demand Forecast</field>
+        <field name="res_model">stock.adv.forecast.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+</odoo>

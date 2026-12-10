@@ -1,0 +1,2564 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* stock_advanced
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20261018\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 11:22+0000\n"
+"PO-Revision-Date: 2026-12-10 11:22+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_forecast.py:0
+#: code:addons/stock_advanced/models/stock_adv_forecast.py:0
+msgid ""
+"%(count)s reordering rules created or updated. Skipped %(skip)s rows without"
+" demand."
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_count.py:0
+#: code:addons/stock_advanced/models/stock_adv_count.py:0
+msgid "%s is tracked by lot/serial: scan the lot barcode instead."
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.actions.report,print_report_name:stock_advanced.action_report_stock_adv_count
+msgid "'Count Sheet - %s' % object.name"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields.selection,name:stock_advanced.selection__stock_adv_aging_report__age_bucket__0_30
+msgid "0-30 days"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields.selection,name:stock_advanced.selection__stock_adv_aging_report__age_bucket__181_365
+msgid "181-365 days"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields.selection,name:stock_advanced.selection__stock_adv_aging_report__age_bucket__31_60
+msgid "31-60 days"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields.selection,name:stock_advanced.selection__stock_adv_aging_report__age_bucket__61_90
+msgid "61-90 days"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields.selection,name:stock_advanced.selection__stock_adv_aging_report__age_bucket__91_180
+msgid "91-180 days"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_count_form
+msgid "<i class=\"fa fa-barcode fa-2x\" title=\"Barcode\"/>"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_count_form
+msgid "<span class=\"o_stat_text\">Counted</span>"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.report_stock_adv_count
+msgid "<strong>Counter: </strong>"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.report_stock_adv_count
+msgid "<strong>Date: </strong>"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_request_form
+msgid "<strong>Rejected: </strong>"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.report_stock_adv_count
+msgid "<strong>Warehouse: </strong>"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields.selection,name:stock_advanced.selection__product_product__stock_adv_abc__a
+#: model:ir.model.fields.selection,name:stock_advanced.selection__product_template__stock_adv_abc__a
+#: model:ir.model.fields.selection,name:stock_advanced.selection__stock_adv_forecast__abc_class__a
+msgid "A"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields.selection,name:stock_advanced.selection__stock_adv_cycle_plan__abc_classes__ab
+msgid "A and B"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_request.py:0
+#: code:addons/stock_advanced/models/stock_adv_request.py:0
+msgid "A delivered request cannot be cancelled."
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_count.py:0
+#: code:addons/stock_advanced/models/stock_adv_count.py:0
+msgid "A done count cannot be cancelled."
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields.selection,name:stock_advanced.selection__stock_adv_cycle_plan__abc_classes__a
+msgid "A only"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,help:stock_advanced.field_product_product__stock_adv_abc
+msgid ""
+"A: products making up the first share of consumption value (default 80%), B:"
+" the next share (up to 95%), C: the rest."
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_forecast__abc_class
+msgid "ABC"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_classify_wizard_form
+msgid "ABC (cumulative value share)"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_dashboard.py:0
+#: code:addons/stock_advanced/models/stock_adv_dashboard.py:0
+#: model:ir.actions.act_window,name:stock_advanced.action_stock_adv_product_abc
+#: model:ir.ui.menu,name:stock_advanced.menu_stock_adv_abc
+#: model_terms:ir.ui.view,arch_db:stock_advanced.product_product_abc_list
+msgid "ABC / XYZ Analysis"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/wizard/stock_adv_classify_wizard.py:0
+#: code:addons/stock_advanced/wizard/stock_adv_classify_wizard.py:0
+msgid "ABC / XYZ Analysis (%s products classified)"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_classify_wizard_form
+msgid "ABC / XYZ Classification"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.product_product_abc_pivot
+msgid "ABC / XYZ Matrix"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_product_product__stock_adv_abc
+#: model:ir.model.fields,field_description:stock_advanced.field_product_template__stock_adv_abc
+#: model_terms:ir.ui.view,arch_db:stock_advanced.product_product_abc_search
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_forecast_search
+msgid "ABC Class"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_cycle_plan__abc_classes
+msgid "ABC Filter"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-javascript
+#: code:addons/_dev/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+#: code:addons/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+msgid "ABC classes"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_classify_wizard_form
+msgid ""
+"ABC ranks products by the value delivered or consumed in the period.\n"
+"                    XYZ measures how stable their monthly demand is. The classification also runs\n"
+"                    automatically every month with the default values."
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count__abs_diff_value
+msgid "Absolute Value Difference"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_count_form
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_cycle_plan_form
+msgid "Accuracy %"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count__accuracy
+msgid "Accuracy (%)"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count__message_needaction
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_cycle_plan__message_needaction
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request__message_needaction
+msgid "Action Needed"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_cycle_plan__active
+msgid "Active"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count__activity_ids
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request__activity_ids
+msgid "Activities"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count__activity_exception_decoration
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count__activity_state
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request__activity_state
+msgid "Activity State"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count__activity_type_icon
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request__activity_type_icon
+msgid "Activity Type Icon"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_request.py:0
+#: code:addons/stock_advanced/models/stock_adv_request.py:0
+msgid "Add at least one product to request %s."
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.actions.act_window,help:stock_advanced.action_stock_adv_request_my
+msgid ""
+"Add the products you need and submit: you are notified when the manager "
+"approves and when they are delivered."
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.res_config_settings_view_form_stock_adv
+msgid "Advanced Inventory"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model,name:stock_advanced.model_stock_adv_dashboard
+msgid "Advanced Inventory Dashboard"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.actions.server,name:stock_advanced.ir_cron_stock_adv_classify_ir_actions_server
+msgid "Advanced Inventory: ABC/XYZ classification"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.actions.server,name:stock_advanced.ir_cron_stock_adv_cycle_plans_ir_actions_server
+msgid "Advanced Inventory: generate due cycle counts"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.actions.server,name:stock_advanced.ir_cron_stock_adv_forecast_ir_actions_server
+msgid "Advanced Inventory: rebuild demand forecast"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_aging_report__age_bucket
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_aging_report_search
+msgid "Age"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_aging_report__age_days
+msgid "Age (days)"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-javascript
+#: code:addons/_dev/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+#: code:addons/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+msgid "All"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields.selection,name:stock_advanced.selection__stock_adv_cycle_plan__abc_classes__all
+msgid "All Products"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_dashboard.py:0
+#: code:addons/stock_advanced/models/stock_adv_dashboard.py:0
+#: model:ir.ui.menu,name:stock_advanced.menu_stock_adv_request_all
+msgid "All Requests"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_request.py:0
+#: code:addons/stock_advanced/models/stock_adv_request.py:0
+msgid "All products were delivered."
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_dashboard.py:0
+#: code:addons/stock_advanced/models/stock_adv_dashboard.py:0
+#: model:ir.ui.menu,name:stock_advanced.menu_stock_adv_analysis
+msgid "Analysis"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_classify_wizard__period_days
+msgid "Analysis Period (days)"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_request_form
+msgid "Approve"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_count_form
+msgid "Approve & Apply"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_count.py:0
+#: code:addons/stock_advanced/models/stock_adv_count.py:0
+msgid "Approve cycle count %s"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_request.py:0
+#: code:addons/stock_advanced/models/stock_adv_request.py:0
+msgid "Approve stock request %s"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count__approved_by_id
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request__approved_by_id
+msgid "Approved By"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request__approved_date
+msgid "Approved Date"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_cycle_plan_form
+msgid "Archived"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_dashboard.py:0
+#: code:addons/stock_advanced/models/stock_adv_dashboard.py:0
+msgid "Ask the warehouse for products"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count__message_attachment_count
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_cycle_plan__message_attachment_count
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request__message_attachment_count
+msgid "Attachment Count"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request_line__qty_available
+msgid "Available"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_cycle_plan__accuracy
+msgid "Avg. Accuracy (%)"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_product_product__stock_adv_daily_usage
+#: model:ir.model.fields,field_description:stock_advanced.field_product_template__stock_adv_daily_usage
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_forecast__daily_usage
+msgid "Avg. Daily Usage"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields.selection,name:stock_advanced.selection__product_product__stock_adv_abc__b
+#: model:ir.model.fields.selection,name:stock_advanced.selection__product_template__stock_adv_abc__b
+#: model:ir.model.fields.selection,name:stock_advanced.selection__stock_adv_forecast__abc_class__b
+msgid "B"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields.selection,name:stock_advanced.selection__stock_adv_cycle_plan__abc_classes__b
+msgid "B only"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_count_form
+msgid "Back to Counting"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.report_stock_adv_count
+msgid "Barcode"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count__blind_count
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_cycle_plan__blind_count
+msgid "Blind Count"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields.selection,name:stock_advanced.selection__product_product__stock_adv_abc__c
+#: model:ir.model.fields.selection,name:stock_advanced.selection__product_template__stock_adv_abc__c
+#: model:ir.model.fields.selection,name:stock_advanced.selection__stock_adv_forecast__abc_class__c
+msgid "C"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields.selection,name:stock_advanced.selection__stock_adv_cycle_plan__abc_classes__c
+msgid "C only"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_classify_wizard_form
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_count_form
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_forecast_wizard_form
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_reject_wizard_form
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_request_form
+msgid "Cancel"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields.selection,name:stock_advanced.selection__stock_adv_count__state__cancel
+#: model:ir.model.fields.selection,name:stock_advanced.selection__stock_adv_request__state__cancel
+msgid "Cancelled"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_aging_report__categ_id
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_forecast__categ_id
+#: model_terms:ir.ui.view,arch_db:stock_advanced.product_product_abc_search
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_aging_report_search
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_forecast_search
+msgid "Category"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.report_stock_adv_count
+msgid "Checked by: ____________________"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.product_product_abc_search
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_forecast_search
+msgid "Class A"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_classify_wizard__a_pct
+msgid "Class A up to (%)"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.product_product_abc_search
+msgid "Class B"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_classify_wizard__b_pct
+msgid "Class B up to (%)"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.product_product_abc_search
+msgid "Class C"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.product_template_form_view_stock_adv
+msgid "Classification"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_product_product__stock_adv_classified_on
+#: model:ir.model.fields,field_description:stock_advanced.field_product_template__stock_adv_classified_on
+msgid "Classified On"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_classify_wizard_form
+msgid "Classify"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,help:stock_advanced.field_stock_adv_classify_wizard__x_cv
+msgid ""
+"Coefficient of variation (standard deviation / mean) of monthly demand."
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model,name:stock_advanced.model_res_company
+msgid "Companies"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_aging_report__company_id
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count__company_id
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count_line__company_id
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_cycle_plan__company_id
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_forecast__company_id
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request__company_id
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request_line__company_id
+msgid "Company"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_res_config_settings__company_currency_id
+msgid "Company Currency"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_forecast_wizard_form
+msgid "Compute"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.actions.act_window,name:stock_advanced.action_stock_adv_forecast_wizard
+#: model:ir.model,name:stock_advanced.model_stock_adv_forecast_wizard
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_forecast_wizard_form
+msgid "Compute Demand Forecast"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_forecast__computed_on
+msgid "Computed On"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model,name:stock_advanced.model_res_config_settings
+msgid "Config Settings"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_forecast__qty_consumed
+msgid "Consumed in History"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_product_product__stock_adv_usage_value
+msgid "Consumption Value"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.product_product_abc_graph
+msgid "Consumption Value by ABC Class"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count_line__count_id
+msgid "Count"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_res_company__stock_adv_count_threshold
+#: model:ir.model.fields,field_description:stock_advanced.field_res_config_settings__stock_adv_count_threshold
+msgid "Count Approval Threshold"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_count_form
+msgid "Count Session"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_dashboard.py:0
+#: code:addons/stock_advanced/models/stock_adv_dashboard.py:0
+#: model:ir.actions.act_window,name:stock_advanced.action_stock_adv_count
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_cycle_plan__count_count
+#: model:ir.ui.menu,name:stock_advanced.menu_stock_adv_count
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_count_list
+msgid "Count Sessions"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.actions.report,name:stock_advanced.action_report_stock_adv_count
+#: model_terms:ir.ui.view,arch_db:stock_advanced.report_stock_adv_count
+msgid "Count Sheet"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-javascript
+#: code:addons/_dev/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+#: code:addons/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+msgid "Count accuracy (90 days)"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_count.py:0
+#: code:addons/stock_advanced/models/stock_adv_count.py:0
+msgid "Count at least one line before submitting."
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,help:stock_advanced.field_res_company__stock_adv_count_threshold
+#: model:ir.model.fields,help:stock_advanced.field_res_config_settings__stock_adv_count_threshold
+msgid ""
+"Count sessions whose total absolute value difference exceeds this amount "
+"need inventory manager approval. 0 = every count with a difference needs "
+"approval."
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count_line__counted_qty
+#: model_terms:ir.ui.view,arch_db:stock_advanced.report_stock_adv_count
+msgid "Counted"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count__counted_count
+msgid "Counted Lines"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.report_stock_adv_count
+msgid "Counted by: ____________________"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count_line__counted
+msgid "Counted?"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count__user_id
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_cycle_plan__user_id
+msgid "Counter"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_dashboard.py:0
+#: code:addons/stock_advanced/models/stock_adv_dashboard.py:0
+#: model:ir.model.fields.selection,name:stock_advanced.selection__stock_adv_count__state__in_progress
+#: model:ir.ui.menu,name:stock_advanced.menu_stock_adv_counting
+msgid "Counting"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_cycle_plan__count_ids
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_cycle_plan_form
+msgid "Counts"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.res_config_settings_view_form_stock_adv
+msgid "Counts & Dead Stock"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.res_config_settings_view_form_stock_adv
+msgid ""
+"Counts whose absolute value difference exceeds the threshold need manager "
+"approval (0 = any difference). Stock with no outgoing movement for longer "
+"than the dead-stock period is flagged."
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_res_company__stock_adv_cover_days
+#: model:ir.model.fields,field_description:stock_advanced.field_res_config_settings__stock_adv_cover_days
+msgid "Coverage Target (days)"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_forecast_form
+msgid "Create / Update Reordering Rule"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_forecast_list
+msgid "Create / Update Reordering Rules"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.actions.act_window,help:stock_advanced.action_stock_adv_request
+msgid "Create a stock request"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-javascript
+#: code:addons/_dev/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+#: code:addons/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+msgid "Create one"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.actions.act_window,help:stock_advanced.action_stock_adv_cycle_plan
+msgid "Create your first cycle count plan"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_classify_wizard__create_uid
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count__create_uid
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count_line__create_uid
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_cycle_plan__create_uid
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_forecast__create_uid
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_forecast_wizard__create_uid
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_reject_wizard__create_uid
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request__create_uid
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request_line__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_classify_wizard__create_date
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count__create_date
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count_line__create_date
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_cycle_plan__create_date
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_forecast__create_date
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_forecast_wizard__create_date
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_reject_wizard__create_date
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request__create_date
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request_line__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields.selection,name:stock_advanced.selection__stock_adv_forecast__state__critical
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_forecast_search
+msgid "Critical"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_aging_report__currency_id
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count__currency_id
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count_line__currency_id
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_forecast__currency_id
+msgid "Currency"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model,name:stock_advanced.model_stock_adv_count_line
+msgid "Cycle Count Line"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model,name:stock_advanced.model_stock_adv_cycle_plan
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_cycle_plan_form
+msgid "Cycle Count Plan"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_dashboard.py:0
+#: code:addons/stock_advanced/models/stock_adv_dashboard.py:0
+#: model:ir.actions.act_window,name:stock_advanced.action_stock_adv_cycle_plan
+#: model:ir.ui.menu,name:stock_advanced.menu_stock_adv_cycle_plan
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_cycle_plan_list
+msgid "Cycle Count Plans"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model,name:stock_advanced.model_stock_adv_count
+msgid "Cycle Count Session"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.ui.menu,name:stock_advanced.menu_stock_adv_inventory_count
+msgid "Cycle Counts"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_count.py:0
+#: code:addons/_dev/stock_advanced/models/stock_adv_cycle_plan.py:0
+#: code:addons/stock_advanced/models/stock_adv_count.py:0
+#: code:addons/stock_advanced/models/stock_adv_cycle_plan.py:0
+msgid "Cycle count %s"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,help:stock_advanced.field_stock_adv_forecast__reorder_point
+msgid "Daily usage x (lead time + safety days)."
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.ui.menu,name:stock_advanced.menu_stock_adv_dashboard
+msgid "Dashboard"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count__date
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_count_search
+msgid "Date"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_aging_report__days_since_out
+msgid "Days Without Movement"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_forecast__days_of_cover
+msgid "Days of Cover"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_dashboard.py:0
+#: code:addons/stock_advanced/models/stock_adv_dashboard.py:0
+msgid "Days of cover and reorder suggestions"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_dashboard.py:0
+#: code:addons/stock_advanced/models/stock_adv_dashboard.py:0
+#: model:ir.actions.act_window,name:stock_advanced.action_stock_adv_dead_stock
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_aging_report__is_dead
+#: model:ir.ui.menu,name:stock_advanced.menu_stock_adv_dead
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_aging_report_search
+msgid "Dead Stock"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_res_company__stock_adv_dead_days
+#: model:ir.model.fields,field_description:stock_advanced.field_res_config_settings__stock_adv_dead_days
+msgid "Dead Stock After (days)"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-javascript
+#: code:addons/_dev/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+#: code:addons/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+msgid "Dead stock"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_res_company__stock_adv_lead_days
+#: model:ir.model.fields,field_description:stock_advanced.field_res_config_settings__stock_adv_lead_days
+msgid "Default Lead Time (days)"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,help:stock_advanced.field_stock_adv_count_line__product_uom_id
+#: model:ir.model.fields,help:stock_advanced.field_stock_adv_forecast__uom_id
+msgid "Default unit of measure used for all stock operations."
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,help:stock_advanced.field_stock_adv_request__location_id
+msgid "Defaults to the warehouse stock location."
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request__location_dest_id
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_request_search
+msgid "Deliver To"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request_line__qty_done
+#: model:ir.model.fields.selection,name:stock_advanced.selection__stock_adv_request__state__done
+msgid "Delivered"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_forecast_form
+msgid "Demand"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_dashboard.py:0
+#: code:addons/stock_advanced/models/stock_adv_dashboard.py:0
+#: model:ir.actions.act_window,name:stock_advanced.action_stock_adv_forecast
+#: model:ir.ui.menu,name:stock_advanced.menu_stock_adv_forecast
+#: model_terms:ir.ui.view,arch_db:stock_advanced.res_config_settings_view_form_stock_adv
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_forecast_form
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_forecast_list
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_forecast_pivot
+msgid "Demand Forecast"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model,name:stock_advanced.model_stock_adv_forecast
+msgid "Demand Forecast & Reorder Suggestion"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_res_company__stock_adv_history_days
+#: model:ir.model.fields,field_description:stock_advanced.field_res_config_settings__stock_adv_history_days
+msgid "Demand History (days)"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,help:stock_advanced.field_product_product__stock_adv_xyz
+msgid ""
+"Demand variability (coefficient of variation of monthly consumption). X: "
+"steady, Y: variable, Z: irregular or no demand."
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-javascript
+#: code:addons/_dev/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+#: code:addons/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+msgid "Details"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count_line__diff_qty
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_count_form
+msgid "Difference"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_product_product__display_name
+#: model:ir.model.fields,field_description:stock_advanced.field_product_template__display_name
+#: model:ir.model.fields,field_description:stock_advanced.field_res_company__display_name
+#: model:ir.model.fields,field_description:stock_advanced.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_aging_report__display_name
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_classify_wizard__display_name
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count__display_name
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count_line__display_name
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_cycle_plan__display_name
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_dashboard__display_name
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_forecast__display_name
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_forecast_wizard__display_name
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_reject_wizard__display_name
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request__display_name
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request_line__display_name
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_picking__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields.selection,name:stock_advanced.selection__stock_adv_count__state__done
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_count_search
+msgid "Done"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields.selection,name:stock_advanced.selection__stock_adv_count__state__draft
+#: model:ir.model.fields.selection,name:stock_advanced.selection__stock_adv_request__state__draft
+msgid "Draft"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.actions.act_window,help:stock_advanced.action_stock_adv_request
+msgid ""
+"Employees ask for products, the inventory manager approves, and an internal "
+"transfer is created."
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,help:stock_advanced.field_stock_adv_count_line__tracking
+msgid "Ensure the traceability of a storable product in your warehouse."
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_dashboard.py:0
+#: code:addons/stock_advanced/models/stock_adv_dashboard.py:0
+msgid "Every internal request"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_dashboard.py:0
+#: code:addons/stock_advanced/models/stock_adv_dashboard.py:0
+msgid "Every stock movement"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count__message_follower_ids
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_cycle_plan__message_follower_ids
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request__message_follower_ids
+msgid "Followers"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count__message_partner_ids
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_cycle_plan__message_partner_ids
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request__message_partner_ids
+msgid "Followers (Partners)"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,help:stock_advanced.field_stock_adv_count__activity_type_icon
+#: model:ir.model.fields,help:stock_advanced.field_stock_adv_request__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.actions.act_window,help:stock_advanced.action_stock_adv_cycle_plan
+msgid ""
+"For example: count class A products every 30 days and class C every 180 days. Count sessions are\n"
+"               generated automatically on the due date and assigned to the counter."
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-javascript
+#: code:addons/_dev/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+#: code:addons/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+msgid "Forecast not computed yet"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-javascript
+#: code:addons/_dev/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+#: code:addons/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+msgid "Forecast of"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_forecast__qty_forecast
+msgid "Forecasted"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_cycle_plan_form
+msgid "Generate Count Now"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-javascript
+#: code:addons/_dev/stock_advanced/static/src/dashboard/stock_adv_dashboard.js:0
+#: code:addons/stock_advanced/static/src/dashboard/stock_adv_dashboard.js:0
+msgid "Good afternoon"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-javascript
+#: code:addons/_dev/stock_advanced/static/src/dashboard/stock_adv_dashboard.js:0
+#: code:addons/stock_advanced/static/src/dashboard/stock_adv_dashboard.js:0
+msgid "Good evening"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-javascript
+#: code:addons/_dev/stock_advanced/static/src/dashboard/stock_adv_dashboard.js:0
+#: code:addons/stock_advanced/static/src/dashboard/stock_adv_dashboard.js:0
+msgid "Good morning"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count__has_message
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_cycle_plan__has_message
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request__has_message
+msgid "Has Message"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,help:stock_advanced.field_stock_adv_cycle_plan__blind_count
+msgid ""
+"Hide the theoretical quantity from counters who are not inventory managers."
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_forecast__history_days
+msgid "History (days)"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_dashboard.py:0
+#: code:addons/stock_advanced/models/stock_adv_dashboard.py:0
+msgid "How long stock has been sitting"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,help:stock_advanced.field_stock_adv_forecast__days_of_cover
+msgid ""
+"How many days the forecasted quantity lasts at the average usage. 9999 = no "
+"demand."
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_product_product__id
+#: model:ir.model.fields,field_description:stock_advanced.field_product_template__id
+#: model:ir.model.fields,field_description:stock_advanced.field_res_company__id
+#: model:ir.model.fields,field_description:stock_advanced.field_res_config_settings__id
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_aging_report__id
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_classify_wizard__id
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count__id
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count_line__id
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_cycle_plan__id
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_dashboard__id
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_forecast__id
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_forecast_wizard__id
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_reject_wizard__id
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request__id
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request_line__id
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_picking__id
+msgid "ID"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count__activity_exception_icon
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request__activity_exception_icon
+msgid "Icon"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,help:stock_advanced.field_stock_adv_count__activity_exception_icon
+#: model:ir.model.fields,help:stock_advanced.field_stock_adv_request__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,help:stock_advanced.field_stock_adv_count__message_needaction
+#: model:ir.model.fields,help:stock_advanced.field_stock_adv_cycle_plan__message_needaction
+#: model:ir.model.fields,help:stock_advanced.field_stock_adv_request__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,help:stock_advanced.field_stock_adv_count__message_has_error
+#: model:ir.model.fields,help:stock_advanced.field_stock_adv_count__message_has_sms_error
+#: model:ir.model.fields,help:stock_advanced.field_stock_adv_cycle_plan__message_has_error
+#: model:ir.model.fields,help:stock_advanced.field_stock_adv_cycle_plan__message_has_sms_error
+#: model:ir.model.fields,help:stock_advanced.field_stock_adv_request__message_has_error
+#: model:ir.model.fields,help:stock_advanced.field_stock_adv_request__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields.selection,name:stock_advanced.selection__stock_adv_request__state__approved
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_request_search
+msgid "In Transfer"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_forecast__qty_incoming
+msgid "Incoming"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_aging_report__in_date
+msgid "Incoming Date"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model,name:stock_advanced.model_stock_adv_request
+msgid "Internal Stock Request"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model,name:stock_advanced.model_stock_adv_request_line
+msgid "Internal Stock Request Line"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.actions.client,name:stock_advanced.action_stock_adv_dashboard
+#: model:ir.ui.menu,name:stock_advanced.menu_stock_adv_inventory_hub
+#: model:ir.ui.menu,name:stock_advanced.menu_stock_adv_root
+msgid "Inventory Hub"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count__message_is_follower
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_cycle_plan__message_is_follower
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request__message_is_follower
+msgid "Is Follower"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_cycle_plan__last_date
+msgid "Last Count"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_aging_report__last_out_date
+msgid "Last Delivery/Consumption"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_classify_wizard__write_uid
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count__write_uid
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count_line__write_uid
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_cycle_plan__write_uid
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_forecast__write_uid
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_forecast_wizard__write_uid
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_reject_wizard__write_uid
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request__write_uid
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request_line__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_classify_wizard__write_date
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count__write_date
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count_line__write_date
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_cycle_plan__write_date
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_forecast__write_date
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_forecast_wizard__write_date
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_reject_wizard__write_date
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request__write_date
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request_line__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_forecast__lead_days
+msgid "Lead Time (days)"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_dashboard.py:0
+#: code:addons/stock_advanced/models/stock_adv_dashboard.py:0
+msgid "Lead time, safety, thresholds"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,help:stock_advanced.field_stock_adv_forecast_wizard__categ_ids
+msgid "Leave empty for all products."
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,help:stock_advanced.field_stock_adv_cycle_plan__location_ids
+msgid "Leave empty to count the whole warehouse stock location."
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,help:stock_advanced.field_stock_adv_cycle_plan__max_lines
+msgid ""
+"Limit each session to this many quants (oldest counted first). 0 = no limit."
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count__line_ids
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_count_form
+msgid "Lines"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count__line_count
+msgid "Lines Count"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count__diff_count
+msgid "Lines with Difference"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_count_form
+msgid "Load Stock of Locations"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_aging_report__location_id
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count_line__location_id
+#: model_terms:ir.ui.view,arch_db:stock_advanced.report_stock_adv_count
+msgid "Location"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count__location_ids
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_cycle_plan__location_ids
+msgid "Locations"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_aging_report__lot_id
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count_line__lot_id
+#: model_terms:ir.ui.view,arch_db:stock_advanced.report_stock_adv_count
+msgid "Lot/Serial"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_cycle_plan__max_lines
+msgid "Max Lines per Count"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count__message_has_error
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_cycle_plan__message_has_error
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request__message_has_error
+msgid "Message Delivery error"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count__message_ids
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_cycle_plan__message_ids
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request__message_ids
+msgid "Messages"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_dashboard.py:0
+#: code:addons/stock_advanced/models/stock_adv_dashboard.py:0
+msgid "Moves Analysis"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count__my_activity_date_deadline
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_count_search
+msgid "My Counts"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_dashboard.py:0
+#: code:addons/stock_advanced/models/stock_adv_dashboard.py:0
+#: model:ir.ui.menu,name:stock_advanced.menu_stock_adv_request_my
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_request_search
+msgid "My Requests"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.actions.act_window,name:stock_advanced.action_stock_adv_request_my
+msgid "My Stock Requests"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-javascript
+#: code:addons/_dev/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+#: code:addons/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+msgid "My recent requests"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count__name
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_cycle_plan__name
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request__name
+msgid "Name"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-javascript
+#: code:addons/_dev/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+#: code:addons/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+msgid "Needs replenishment"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count__diff_value
+msgid "Net Value Difference"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_count.py:0
+#: code:addons/_dev/stock_advanced/models/stock_adv_request.py:0
+#: code:addons/stock_advanced/models/stock_adv_count.py:0
+#: code:addons/stock_advanced/models/stock_adv_request.py:0
+msgid "New"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-javascript
+#: code:addons/_dev/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+#: code:addons/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+msgid "New Request"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count__activity_date_deadline
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count__activity_summary
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request__activity_summary
+msgid "Next Activity Summary"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count__activity_type_id
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request__activity_type_id
+msgid "Next Activity Type"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_cycle_plan__next_date
+msgid "Next Count"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields.selection,name:stock_advanced.selection__stock_adv_forecast__state__no_demand
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_forecast_search
+msgid "No Demand"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.actions.act_window,help:stock_advanced.action_stock_adv_dead_stock
+msgid "No dead stock"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,help:stock_advanced.field_stock_adv_aging_report__is_dead
+msgid ""
+"No delivery or consumption from this warehouse for longer than the \"Dead "
+"Stock After\" setting."
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.actions.act_window,help:stock_advanced.action_stock_adv_forecast
+msgid "No forecast yet"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-javascript
+#: code:addons/_dev/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+#: code:addons/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+msgid "No menu matches \""
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_count.py:0
+#: code:addons/stock_advanced/models/stock_adv_count.py:0
+msgid "No product or lot matches \"%s\"."
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.actions.act_window,help:stock_advanced.action_stock_adv_aging_report
+msgid "No stock on hand"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.actions.act_window,help:stock_advanced.action_stock_adv_product_abc
+msgid "No storable products yet"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields.selection,name:stock_advanced.selection__stock_adv_request__priority__0
+msgid "Normal"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count_line__note
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request_line__note
+msgid "Note"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count__notes
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_count_form
+msgid "Notes"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-javascript
+#: code:addons/_dev/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+#: code:addons/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+msgid "Nothing to reorder."
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count__message_needaction_counter
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_cycle_plan__message_needaction_counter
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request__message_needaction_counter
+msgid "Number of Actions"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count__message_has_error_counter
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_cycle_plan__message_has_error_counter
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request__message_has_error_counter
+msgid "Number of errors"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,help:stock_advanced.field_stock_adv_count__message_needaction_counter
+#: model:ir.model.fields,help:stock_advanced.field_stock_adv_cycle_plan__message_needaction_counter
+#: model:ir.model.fields,help:stock_advanced.field_stock_adv_request__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,help:stock_advanced.field_stock_adv_count__message_has_error_counter
+#: model:ir.model.fields,help:stock_advanced.field_stock_adv_cycle_plan__message_has_error_counter
+#: model:ir.model.fields,help:stock_advanced.field_stock_adv_request__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields.selection,name:stock_advanced.selection__stock_adv_forecast__state__ok
+msgid "OK"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_aging_report_search
+msgid "Older than 1 year"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_aging_report_search
+msgid "Older than 90 days"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_forecast__qty_on_hand
+#: model_terms:ir.ui.view,arch_db:stock_advanced.product_product_abc_list
+msgid "On Hand"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,help:stock_advanced.field_stock_adv_forecast__qty_forecast
+msgid "On hand + incoming - outgoing."
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,help:stock_advanced.field_stock_adv_count_line__counted
+msgid "Only counted lines are applied to stock."
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_request.py:0
+#: code:addons/stock_advanced/models/stock_adv_request.py:0
+msgid "Only draft, rejected or cancelled requests can be deleted."
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_count.py:0
+#: code:addons/stock_advanced/models/stock_adv_count.py:0
+msgid "Only inventory managers can approve counts."
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_request.py:0
+#: code:addons/stock_advanced/models/stock_adv_request.py:0
+msgid "Only inventory managers can approve or reject stock requests."
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_count_search
+msgid "Open"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-javascript
+#: code:addons/_dev/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+#: code:addons/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+msgid "Open counts"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-javascript
+#: code:addons/_dev/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+#: code:addons/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+msgid "Out / critical"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields.selection,name:stock_advanced.selection__stock_adv_forecast__state__out
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_forecast_search
+msgid "Out of Stock"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_forecast__qty_outgoing
+msgid "Outgoing"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields.selection,name:stock_advanced.selection__stock_adv_aging_report__age_bucket__365
+msgid "Over 1 year"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields.selection,name:stock_advanced.selection__stock_adv_forecast__state__overstock
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_forecast_search
+msgid "Overstock"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/wizard/stock_adv_classify_wizard.py:0
+#: code:addons/stock_advanced/wizard/stock_adv_classify_wizard.py:0
+msgid "Percentages must satisfy 0 < A < B ≤ 100."
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_classify_wizard_form
+msgid "Period"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_dashboard.py:0
+#: code:addons/stock_advanced/models/stock_adv_dashboard.py:0
+msgid "Physical Inventory"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.actions.act_window,help:stock_advanced.action_stock_adv_count
+msgid ""
+"Pick a warehouse, start counting, then scan barcodes: each scan adds one unit.\n"
+"               Differences above the approval threshold go to the inventory manager."
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request__picking_count
+msgid "Picking Count"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count__plan_id
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_count_search
+msgid "Plan"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_cycle_plan.py:0
+#: code:addons/stock_advanced/models/stock_adv_cycle_plan.py:0
+msgid "Plan \"%s\" found no stock to count."
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_dashboard.py:0
+#: code:addons/stock_advanced/models/stock_adv_dashboard.py:0
+#: model:ir.ui.menu,name:stock_advanced.menu_stock_adv_planning
+msgid "Planning"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_count_form
+msgid "Print Count Sheet"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request__priority
+msgid "Priority"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model,name:stock_advanced.model_product_template
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_aging_report__product_id
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count_line__product_id
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_forecast__product_id
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request_line__product_id
+#: model_terms:ir.ui.view,arch_db:stock_advanced.report_stock_adv_count
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_aging_report_search
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_request_search
+msgid "Product"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_cycle_plan__categ_ids
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_forecast_wizard__categ_ids
+msgid "Product Categories"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_aging_report__product_tmpl_id
+msgid "Product Template"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model,name:stock_advanced.model_product_product
+msgid "Product Variant"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request__line_ids
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_request_form
+msgid "Products"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_forecast_graph
+msgid "Products by Status"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_dashboard.py:0
+#: code:addons/stock_advanced/models/stock_adv_dashboard.py:0
+msgid "Products by value and demand stability"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request__reason
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_request_form
+msgid "Purpose"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_aging_report__quantity
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request_line__qty
+msgid "Quantity"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_reject_wizard__reason
+msgid "Reason"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_dashboard.py:0
+#: code:addons/stock_advanced/models/stock_adv_dashboard.py:0
+msgid "Rebuild suggestions now"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_dashboard.py:0
+#: code:addons/stock_advanced/models/stock_adv_dashboard.py:0
+msgid "Reclassify all products"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_dashboard.py:0
+#: code:addons/stock_advanced/models/stock_adv_dashboard.py:0
+#: model:ir.ui.menu,name:stock_advanced.menu_stock_adv_forecast_wizard
+msgid "Recompute Forecast"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_dashboard.py:0
+#: code:addons/stock_advanced/models/stock_adv_dashboard.py:0
+msgid "Recurring count schedules"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-javascript
+#: code:addons/_dev/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+#: code:addons/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+msgid "Refresh"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_reject_wizard_form
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_request_form
+msgid "Reject"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_request.py:0
+#: code:addons/stock_advanced/models/stock_adv_request.py:0
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_reject_wizard_form
+msgid "Reject Request"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model,name:stock_advanced.model_stock_adv_reject_wizard
+msgid "Reject Stock Request"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields.selection,name:stock_advanced.selection__stock_adv_request__state__rejected
+msgid "Rejected"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request__rejection_reason
+msgid "Rejection Reason"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields.selection,name:stock_advanced.selection__stock_adv_forecast__state__reorder
+msgid "Reorder"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_forecast__reorder_point
+msgid "Reorder Point"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,help:stock_advanced.field_stock_adv_forecast__max_qty
+msgid "Reorder point + daily usage x coverage target."
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_forecast__orderpoint_id
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_forecast_form
+msgid "Reordering Rule"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_cycle_plan__interval_days
+msgid "Repeat Every (days)"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_dashboard.py:0
+#: code:addons/stock_advanced/models/stock_adv_dashboard.py:0
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_forecast_form
+msgid "Replenishment"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request_line__request_id
+msgid "Request"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_request.py:0
+#: code:addons/stock_advanced/models/stock_adv_request.py:0
+msgid "Request approved; transfer %s created."
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.actions.act_window,help:stock_advanced.action_stock_adv_request_my
+msgid "Request products from the warehouse"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-javascript
+#: code:addons/_dev/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+#: code:addons/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+msgid "Request products from the warehouse and follow their delivery."
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_request.py:0
+#: code:addons/stock_advanced/models/stock_adv_request.py:0
+msgid "Request rejected: %s"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request__requested_by_id
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_request_search
+msgid "Requested By"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.constraint,message:stock_advanced.constraint_stock_adv_request_line_qty_positive
+msgid "Requested quantities must be positive."
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_dashboard.py:0
+#: code:addons/stock_advanced/models/stock_adv_dashboard.py:0
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_reject_wizard__request_ids
+#: model:ir.ui.menu,name:stock_advanced.menu_stock_adv_requests
+msgid "Requests"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.actions.act_window,name:stock_advanced.action_stock_adv_request_to_approve
+msgid "Requests to Approve"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-javascript
+#: code:addons/_dev/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+#: code:addons/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+msgid "Requests to approve"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_dashboard.py:0
+#: code:addons/stock_advanced/models/stock_adv_dashboard.py:0
+msgid "Requests waiting for your decision"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request__date_required
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_request_search
+msgid "Required By"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_request_form
+msgid "Reset to Draft"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count__activity_user_id
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request__activity_user_id
+msgid "Responsible User"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.actions.act_window,name:stock_advanced.action_stock_adv_classify_wizard
+msgid "Run ABC / XYZ Classification"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model,name:stock_advanced.model_stock_adv_classify_wizard
+msgid "Run ABC/XYZ Classification"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_dashboard.py:0
+#: code:addons/stock_advanced/models/stock_adv_dashboard.py:0
+#: model:ir.ui.menu,name:stock_advanced.menu_stock_adv_classify
+msgid "Run Classification"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.actions.act_window,help:stock_advanced.action_stock_adv_product_abc
+msgid ""
+"Run the classification from the dashboard, or wait for the monthly automatic"
+" run."
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count__message_has_sms_error
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_cycle_plan__message_has_sms_error
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_forecast__safety_days
+msgid "Safety (days)"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_res_company__stock_adv_safety_days
+#: model:ir.model.fields,field_description:stock_advanced.field_res_config_settings__stock_adv_safety_days
+msgid "Safety Stock (days)"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_count_form
+msgid "Same as theoretical"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count__barcode_input
+msgid "Scan Barcode"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,help:stock_advanced.field_stock_adv_count__barcode_input
+msgid "Scan a product or lot barcode to add 1 to its counted quantity."
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_dashboard.py:0
+#: code:addons/stock_advanced/models/stock_adv_dashboard.py:0
+msgid "Scan and count stock"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_count_form
+msgid "Scan or type a product / lot barcode, then press Enter…"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_count.py:0
+#: code:addons/stock_advanced/models/stock_adv_count.py:0
+msgid "Scan the lot"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-javascript
+#: code:addons/_dev/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+#: code:addons/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+msgid "Search the menu… (Enter opens the first result)"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_dashboard.py:0
+#: code:addons/stock_advanced/models/stock_adv_dashboard.py:0
+msgid "Settings"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count__show_theoretical
+msgid "Show Theoretical"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request__location_id
+msgid "Source Location"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request__warehouse_id
+msgid "Source Warehouse"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_dashboard.py:0
+#: code:addons/stock_advanced/models/stock_adv_dashboard.py:0
+msgid "Standard inventory adjustments"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_dashboard.py:0
+#: code:addons/stock_advanced/models/stock_adv_dashboard.py:0
+msgid "Standard reordering rules"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_count_form
+msgid "Start Counting"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.actions.act_window,help:stock_advanced.action_stock_adv_count
+msgid "Start a cycle count"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count__state
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count_line__state
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request__state
+msgid "State"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_forecast__state_sequence
+msgid "State Sequence"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_forecast__state
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_count_search
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_forecast_search
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_request_search
+msgid "Status"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,help:stock_advanced.field_stock_adv_count__activity_state
+#: model:ir.model.fields,help:stock_advanced.field_stock_adv_request__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_forecast_form
+msgid "Stock"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_dashboard.py:0
+#: code:addons/stock_advanced/models/stock_adv_dashboard.py:0
+#: model:ir.actions.act_window,name:stock_advanced.action_stock_adv_aging_report
+#: model:ir.ui.menu,name:stock_advanced.menu_stock_adv_aging
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_aging_report_list
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_aging_report_pivot
+msgid "Stock Aging"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model,name:stock_advanced.model_stock_adv_aging_report
+msgid "Stock Aging Analysis"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_picking__stock_adv_request_id
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_request_form
+msgid "Stock Request"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.actions.act_window,name:stock_advanced.action_stock_adv_request
+#: model:ir.ui.menu,name:stock_advanced.menu_stock_adv_inventory_request
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_request_list
+msgid "Stock Requests"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_forecast__stock_value
+msgid "Stock Value"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_aging_report_graph
+msgid "Stock Value by Age"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.actions.act_window,help:stock_advanced.action_stock_adv_dead_stock
+msgid ""
+"Stock is flagged when nothing left its warehouse for longer than the period "
+"in Inventory settings."
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-javascript
+#: code:addons/_dev/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+#: code:addons/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+msgid "Stock levels look healthy."
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-javascript
+#: code:addons/_dev/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+#: code:addons/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+msgid "Stock value"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-javascript
+#: code:addons/_dev/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+#: code:addons/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+msgid "Stock value by age"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_dashboard.py:0
+#: code:addons/stock_advanced/models/stock_adv_dashboard.py:0
+msgid "Stock with no movement"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_request_form
+msgid "Submit for Approval"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_forecast__suggested_qty
+msgid "Suggested Qty"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_forecast__suggested_value
+msgid "Suggested Value"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-javascript
+#: code:addons/_dev/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+#: code:addons/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+msgid "Suggested purchases"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_forecast__max_qty
+msgid "Target Max"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/wizard/stock_adv_classify_wizard.py:0
+#: code:addons/stock_advanced/wizard/stock_adv_classify_wizard.py:0
+msgid "The analysis period must be at least 30 days."
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.constraint,message:stock_advanced.constraint_stock_adv_cycle_plan_interval_positive
+msgid "The interval must be positive."
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_request.py:0
+#: code:addons/stock_advanced/models/stock_adv_request.py:0
+msgid "The transfer is already in progress: ask the warehouse to cancel it."
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count_line__theoretical_qty
+#: model_terms:ir.ui.view,arch_db:stock_advanced.report_stock_adv_count
+msgid "Theoretical"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_count.py:0
+#: code:addons/stock_advanced/models/stock_adv_count.py:0
+msgid "There is no stock to count in the selected locations."
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_dashboard.py:0
+#: code:addons/stock_advanced/models/stock_adv_dashboard.py:0
+#: model:ir.model.fields.selection,name:stock_advanced.selection__stock_adv_count__state__to_approve
+#: model:ir.ui.menu,name:stock_advanced.menu_stock_adv_request_to_approve
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_count_search
+msgid "To Approve"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_forecast_search
+msgid "To Order"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.product_product_abc_list
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_aging_report_list
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_count_form
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_count_list
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_forecast_list
+msgid "Total"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count_line__tracking
+msgid "Tracking"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model,name:stock_advanced.model_stock_picking
+msgid "Transfer"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request__picking_ids
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_request_form
+msgid "Transfers"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,help:stock_advanced.field_stock_adv_count__activity_exception_decoration
+#: model:ir.model.fields,help:stock_advanced.field_stock_adv_request__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count_line__product_uom_id
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_forecast__uom_id
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request_line__product_uom_id
+#: model_terms:ir.ui.view,arch_db:stock_advanced.report_stock_adv_count
+msgid "Unit"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_aging_report__unit_cost
+msgid "Unit Cost"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_count.py:0
+#: code:addons/stock_advanced/models/stock_adv_count.py:0
+msgid "Unknown barcode"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields.selection,name:stock_advanced.selection__stock_adv_request__priority__1
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_request_search
+msgid "Urgent"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_forecast_wizard_form
+msgid ""
+"Usage is averaged over the demand history set in Inventory settings. Lead time comes from the\n"
+"                    product's first vendor, or the default lead time. The forecast is also rebuilt every night."
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.actions.act_window,help:stock_advanced.action_stock_adv_forecast
+msgid ""
+"Use \"Recompute Forecast\" from the dashboard. The forecast is also rebuilt "
+"every night."
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.res_config_settings_view_form_stock_adv
+msgid ""
+"Used to compute reorder points: daily usage x (lead time + safety days), "
+"plus coverage target for the max quantity."
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_count_form
+msgid "Validate"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_aging_report__stock_value
+msgid "Value"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count_line__diff_value
+msgid "Value Difference"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,help:stock_advanced.field_product_product__stock_adv_usage_value
+msgid ""
+"Value of quantities delivered or consumed during the last classification "
+"period."
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/wizard/stock_adv_classify_wizard.py:0
+#: code:addons/stock_advanced/wizard/stock_adv_classify_wizard.py:0
+msgid "Variation limits must satisfy 0 < X < Y."
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields.selection,name:stock_advanced.selection__stock_adv_request__state__submitted
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_request_search
+msgid "Waiting Approval"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_aging_report__warehouse_id
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count__warehouse_id
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_cycle_plan__warehouse_id
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_forecast__warehouse_id
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_aging_report_search
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_count_search
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_forecast_search
+msgid "Warehouse"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-python
+#: code:addons/_dev/stock_advanced/models/stock_adv_request.py:0
+#: code:addons/stock_advanced/models/stock_adv_request.py:0
+msgid "Warehouse %s has no internal transfer operation type."
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_forecast_wizard__warehouse_ids
+msgid "Warehouses"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_count__website_message_ids
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_cycle_plan__website_message_ids
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_request__website_message_ids
+msgid "Website Messages"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,help:stock_advanced.field_stock_adv_count__website_message_ids
+#: model:ir.model.fields,help:stock_advanced.field_stock_adv_cycle_plan__website_message_ids
+#: model:ir.model.fields,help:stock_advanced.field_stock_adv_request__website_message_ids
+msgid "Website communication history"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_cycle_plan_form
+msgid "What to count"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_cycle_plan_form
+msgid "When and who"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_request_form
+msgid "Why do you need these products?"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_reject_wizard_form
+msgid "Why is this request rejected?"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_forecast_search
+msgid "Without Reordering Rule"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields.selection,name:stock_advanced.selection__product_product__stock_adv_xyz__x
+#: model:ir.model.fields.selection,name:stock_advanced.selection__product_template__stock_adv_xyz__x
+#: model:ir.model.fields.selection,name:stock_advanced.selection__stock_adv_forecast__xyz_class__x
+msgid "X"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.product_product_abc_search
+msgid "X (steady)"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_classify_wizard__x_cv
+msgid "X if variation ≤"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_forecast__xyz_class
+msgid "XYZ"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_classify_wizard_form
+msgid "XYZ (demand variability)"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_product_product__stock_adv_xyz
+#: model:ir.model.fields,field_description:stock_advanced.field_product_template__stock_adv_xyz
+#: model_terms:ir.ui.view,arch_db:stock_advanced.product_product_abc_search
+msgid "XYZ Class"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields.selection,name:stock_advanced.selection__product_product__stock_adv_xyz__y
+#: model:ir.model.fields.selection,name:stock_advanced.selection__product_template__stock_adv_xyz__y
+#: model:ir.model.fields.selection,name:stock_advanced.selection__stock_adv_forecast__xyz_class__y
+msgid "Y"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.product_product_abc_search
+msgid "Y (variable)"
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields,field_description:stock_advanced.field_stock_adv_classify_wizard__y_cv
+msgid "Y if variation ≤"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-javascript
+#: code:addons/_dev/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+#: code:addons/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+msgid "You have no requests yet."
+msgstr ""
+
+#. module: stock_advanced
+#: model:ir.model.fields.selection,name:stock_advanced.selection__product_product__stock_adv_xyz__z
+#: model:ir.model.fields.selection,name:stock_advanced.selection__product_template__stock_adv_xyz__z
+#: model:ir.model.fields.selection,name:stock_advanced.selection__stock_adv_forecast__xyz_class__z
+msgid "Z"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.product_product_abc_search
+msgid "Z (irregular)"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-javascript
+#: code:addons/_dev/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+#: code:addons/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+msgid "d"
+msgstr ""
+
+#. module: stock_advanced
+#: model_terms:ir.ui.view,arch_db:stock_advanced.stock_adv_cycle_plan_form
+msgid "e.g. Monthly count – class A"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-javascript
+#: code:addons/_dev/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+#: code:addons/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+msgid "in transfer"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-javascript
+#: code:addons/_dev/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+#: code:addons/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+msgid "late transfers"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-javascript
+#: code:addons/_dev/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+#: code:addons/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+msgid "lines without movement"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-javascript
+#: code:addons/_dev/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+#: code:addons/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+msgid "more at reorder point"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-javascript
+#: code:addons/_dev/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+#: code:addons/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+msgid "overstocked"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-javascript
+#: code:addons/_dev/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+#: code:addons/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+msgid "plans due"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-javascript
+#: code:addons/_dev/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+#: code:addons/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+msgid "products"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-javascript
+#: code:addons/_dev/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+#: code:addons/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+msgid "products in stock"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-javascript
+#: code:addons/_dev/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+#: code:addons/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+msgid "products need attention today."
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-javascript
+#: code:addons/_dev/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+#: code:addons/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+msgid "ready to process"
+msgstr ""
+
+#. module: stock_advanced
+#. odoo-javascript
+#: code:addons/_dev/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+#: code:addons/stock_advanced/static/src/dashboard/stock_adv_dashboard.xml:0
+msgid "to approve ·"
+msgstr ""

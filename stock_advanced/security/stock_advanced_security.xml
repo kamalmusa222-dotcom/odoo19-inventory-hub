@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Multi-company -->
+    <record id="rule_stock_adv_forecast_company" model="ir.rule">
+        <field name="name">Demand forecast: multi-company</field>
+        <field name="model_id" ref="model_stock_adv_forecast"/>
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+    </record>
+    <record id="rule_stock_adv_cycle_plan_company" model="ir.rule">
+        <field name="name">Cycle count plan: multi-company</field>
+        <field name="model_id" ref="model_stock_adv_cycle_plan"/>
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+    </record>
+    <record id="rule_stock_adv_count_company" model="ir.rule">
+        <field name="name">Cycle count: multi-company</field>
+        <field name="model_id" ref="model_stock_adv_count"/>
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+    </record>
+    <record id="rule_stock_adv_request_company" model="ir.rule">
+        <field name="name">Stock request: multi-company</field>
+        <field name="model_id" ref="model_stock_adv_request"/>
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+    </record>
+    <record id="rule_stock_adv_aging_company" model="ir.rule">
+        <field name="name">Stock aging: multi-company</field>
+        <field name="model_id" ref="model_stock_adv_aging_report"/>
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+    </record>
+
+    <!-- Employees see only their own requests; inventory users see all -->
+    <record id="rule_stock_adv_request_own" model="ir.rule">
+        <field name="name">Stock request: own requests</field>
+        <field name="model_id" ref="model_stock_adv_request"/>
+        <field name="domain_force">[('requested_by_id', '=', user.id)]</field>
+        <field name="groups" eval="[(4, ref('base.group_user'))]"/>
+    </record>
+    <record id="rule_stock_adv_request_all" model="ir.rule">
+        <field name="name">Stock request: all requests</field>
+        <field name="model_id" ref="model_stock_adv_request"/>
+        <field name="domain_force">[(1, '=', 1)]</field>
+        <field name="groups" eval="[(4, ref('stock.group_stock_user'))]"/>
+    </record>
+    <record id="rule_stock_adv_request_line_own" model="ir.rule">
+        <field name="name">Stock request line: own requests</field>
+        <field name="model_id" ref="model_stock_adv_request_line"/>
+        <field name="domain_force">[('request_id.requested_by_id', '=', user.id)]</field>
+        <field name="groups" eval="[(4, ref('base.group_user'))]"/>
+    </record>
+    <record id="rule_stock_adv_request_line_all" model="ir.rule">
+        <field name="name">Stock request line: all</field>
+        <field name="model_id" ref="model_stock_adv_request_line"/>
+        <field name="domain_force">[(1, '=', 1)]</field>
+        <field name="groups" eval="[(4, ref('stock.group_stock_user'))]"/>
+    </record>
+</odoo>

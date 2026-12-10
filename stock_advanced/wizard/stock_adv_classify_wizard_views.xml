@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="stock_adv_classify_wizard_form" model="ir.ui.view">
+        <field name="name">stock.adv.classify.wizard.form</field>
+        <field name="model">stock.adv.classify.wizard</field>
+        <field name="arch" type="xml">
+            <form string="ABC / XYZ Classification">
+                <div class="alert alert-info" role="status">
+                    ABC ranks products by the value delivered or consumed in the period.
+                    XYZ measures how stable their monthly demand is. The classification also runs
+                    automatically every month with the default values.
+                </div>
+                <group>
+                    <group string="Period">
+                        <field name="period_days"/>
+                    </group>
+                    <group string="ABC (cumulative value share)">
+                        <field name="a_pct"/>
+                        <field name="b_pct"/>
+                    </group>
+                    <group string="XYZ (demand variability)">
+                        <field name="x_cv"/>
+                        <field name="y_cv"/>
+                    </group>
+                </group>
+                <footer>
+                    <button name="action_run" type="object" string="Classify" class="btn-primary"/>
+                    <button special="cancel" string="Cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_stock_adv_classify_wizard" model="ir.actions.act_window">
+        <field name="name">Run ABC / XYZ Classification</field>
+        <field name="res_model">stock.adv.classify.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+</odoo>

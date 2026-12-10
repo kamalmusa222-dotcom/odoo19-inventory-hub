@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="seq_stock_adv_count" model="ir.sequence">
+        <field name="name">Cycle Count</field>
+        <field name="code">stock.adv.count</field>
+        <field name="prefix">CC/%(year)s/</field>
+        <field name="padding">4</field>
+        <field name="company_id" eval="False"/>
+    </record>
+    <record id="seq_stock_adv_request" model="ir.sequence">
+        <field name="name">Stock Request</field>
+        <field name="code">stock.adv.request</field>
+        <field name="prefix">SR/%(year)s/</field>
+        <field name="padding">4</field>
+        <field name="company_id" eval="False"/>
+    </record>
+</odoo>

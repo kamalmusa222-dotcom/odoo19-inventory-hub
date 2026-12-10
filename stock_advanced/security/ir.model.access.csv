@@ -1,0 +1,14 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_stock_adv_forecast_user,stock.adv.forecast user,model_stock_adv_forecast,stock.group_stock_user,1,0,0,0
+access_stock_adv_forecast_manager,stock.adv.forecast manager,model_stock_adv_forecast,stock.group_stock_manager,1,1,1,1
+access_stock_adv_cycle_plan_user,stock.adv.cycle.plan user,model_stock_adv_cycle_plan,stock.group_stock_user,1,0,0,0
+access_stock_adv_cycle_plan_manager,stock.adv.cycle.plan manager,model_stock_adv_cycle_plan,stock.group_stock_manager,1,1,1,1
+access_stock_adv_count_user,stock.adv.count user,model_stock_adv_count,stock.group_stock_user,1,1,1,0
+access_stock_adv_count_manager,stock.adv.count manager,model_stock_adv_count,stock.group_stock_manager,1,1,1,1
+access_stock_adv_count_line_user,stock.adv.count.line user,model_stock_adv_count_line,stock.group_stock_user,1,1,1,1
+access_stock_adv_request_employee,stock.adv.request employee,model_stock_adv_request,base.group_user,1,1,1,1
+access_stock_adv_request_line_employee,stock.adv.request.line employee,model_stock_adv_request_line,base.group_user,1,1,1,1
+access_stock_adv_aging_report_user,stock.adv.aging.report user,model_stock_adv_aging_report,stock.group_stock_user,1,0,0,0
+access_stock_adv_classify_wizard_manager,stock.adv.classify.wizard manager,model_stock_adv_classify_wizard,stock.group_stock_manager,1,1,1,1
+access_stock_adv_forecast_wizard_user,stock.adv.forecast.wizard user,model_stock_adv_forecast_wizard,stock.group_stock_user,1,1,1,1
+access_stock_adv_reject_wizard_manager,stock.adv.reject.wizard manager,model_stock_adv_reject_wizard,stock.group_stock_manager,1,1,1,1

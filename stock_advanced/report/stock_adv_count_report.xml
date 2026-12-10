@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="action_report_stock_adv_count" model="ir.actions.report">
+        <field name="name">Count Sheet</field>
+        <field name="model">stock.adv.count</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">stock_advanced.report_stock_adv_count</field>
+        <field name="report_file">stock_advanced.report_stock_adv_count</field>
+        <field name="print_report_name">'Count Sheet - %s' % object.name</field>
+        <field name="binding_model_id" ref="model_stock_adv_count"/>
+        <field name="binding_type">report</field>
+    </record>
+
+    <template id="report_stock_adv_count">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="o">
+                <t t-call="web.external_layout">
+                    <div class="page">
+                        <h2>Count Sheet <span t-field="o.name"/></h2>
+                        <div class="row mb-3">
+                            <div class="col-4"><strong>Warehouse: </strong><span t-field="o.warehouse_id"/></div>
+                            <div class="col-4"><strong>Date: </strong><span t-field="o.date"/></div>
+                            <div class="col-4"><strong>Counter: </strong><span t-field="o.user_id"/></div>
+                        </div>
+                        <t t-set="show_theo" t-value="not o.blind_count or o.state == 'done'"/>
+                        <table class="table table-sm o_main_table">
+                            <thead>
+                                <tr>
+                                    <th>Location</th>
+                                    <th>Product</th>
+                                    <th>Barcode</th>
+                                    <th>Lot/Serial</th>
+                                    <th t-if="show_theo" class="text-end">Theoretical</th>
+                                    <th class="text-end">Counted</th>
+                                    <th>Unit</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr t-foreach="o.line_ids" t-as="line">
+                                    <td><span t-field="line.location_id"/></td>
+                                    <td><span t-field="line.product_id"/></td>
+                                    <td><span t-field="line.product_id.barcode"/></td>
+                                    <td><span t-field="line.lot_id"/></td>
+                                    <td t-if="show_theo" class="text-end"><span t-field="line.theoretical_qty"/></td>
+                                    <td class="text-end">
+                                        <t t-if="line.counted"><span t-field="line.counted_qty"/></t>
+                                        <t t-else="">__________</t>
+                                    </td>
+                                    <td><span t-field="line.product_uom_id"/></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <div class="row mt-5">
+                            <div class="col-6">Counted by: ____________________</div>
+                            <div class="col-6">Checked by: ____________________</div>
+                        </div>
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+</odoo>

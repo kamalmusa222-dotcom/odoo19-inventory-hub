@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="stock_advanced.Dashboard">
+        <div class="o_action o_sa_action">
+        <Layout display="{ controlPanel: {} }">
+            <t t-set-slot="layout-buttons">
+                <button class="btn btn-primary me-2" t-on-click="() => this.newRequest()">
+                    <i class="fa fa-plus me-1"/>New Request
+                </button>
+                <button class="btn btn-secondary" t-on-click="() => this.load()" title="Refresh">
+                    <i t-attf-class="fa fa-refresh #{state.loading ? 'fa-spin' : ''}"/>
+                </button>
+            </t>
+            <div class="o_sa">
+                <t t-if="!state.data">
+                    <div class="o_sa_loading"><i class="fa fa-circle-o-notch fa-spin fa-2x"/></div>
+                </t>
+                <t t-else="">
+                    <t t-set="d" t-value="state.data"/>
+                    <t t-set="k" t-value="d.kpis"/>
+
+                    <!-- Hero -->
+                    <section class="o_sa_hero">
+                        <div class="o_sa_hero_text">
+                            <span class="o_sa_eyebrow" t-esc="d.company"/>
+                            <h1><t t-esc="greeting"/>, <t t-esc="d.user"/></h1>
+                            <p t-if="d.is_user">
+                                <t t-if="k.out + k.critical">
+                                    <b t-esc="k.out + k.critical"/> products need attention today.
+                                </t>
+                                <t t-else="">Stock levels look healthy.</t>
+                            </p>
+                            <p t-else="">Request products from the warehouse and follow their delivery.</p>
+                        </div>
+                        <label class="o_sa_search">
+                            <i class="fa fa-search"/>
+                            <input type="search" placeholder="Search the menu… (Enter opens the first result)"
+                                   t-model="state.query" t-on-keydown="onSearchKeydown"/>
+                        </label>
+                    </section>
+
+                    <!-- KPI cards -->
+                    <section t-if="d.is_user" class="o_sa_kpis">
+                        <button class="o_sa_kpi o_sa_c_blue" t-on-click="() => this.open('stock_advanced.action_stock_adv_aging_report')">
+                            <span class="o_sa_kpi_icon"><i class="fa fa-cubes"/></span>
+                            <span class="o_sa_kpi_label">Stock value</span>
+                            <span class="o_sa_kpi_value" t-esc="format(k.stock_value)"/>
+                            <span class="o_sa_kpi_sub"><t t-esc="k.sku_count"/> products in stock</span>
+                        </button>
+                        <button t-attf-class="o_sa_kpi o_sa_c_red #{k.out + k.critical ? 'o_sa_alert' : ''}"
+                                t-on-click="() => this.open('stock_advanced.action_stock_adv_forecast')">
+                            <span class="o_sa_kpi_icon"><i class="fa fa-exclamation-triangle"/></span>
+                            <span class="o_sa_kpi_label">Out / critical</span>
+                            <span class="o_sa_kpi_value"><t t-esc="k.out"/><small> / <t t-esc="k.critical"/></small></span>
+                            <span class="o_sa_kpi_sub"><t t-esc="k.reorder"/> more at reorder point</span>
+                        </button>
+                        <button class="o_sa_kpi o_sa_c_violet" t-on-click="() => this.open('stock_advanced.action_stock_adv_forecast')">
+                            <span class="o_sa_kpi_icon"><i class="fa fa-shopping-cart"/></span>
+                            <span class="o_sa_kpi_label">Suggested purchases</span>
+                            <span class="o_sa_kpi_value" t-esc="format(k.suggested_value)"/>
+                            <span class="o_sa_kpi_sub">
+                                <t t-if="k.forecast_date">Forecast of <t t-esc="k.forecast_date.slice(0, 16)"/></t>
+                                <t t-else="">Forecast not computed yet</t>
+                            </span>
+                        </button>
+                        <button class="o_sa_kpi o_sa_c_amber" t-on-click="() => this.open('stock_advanced.action_stock_adv_request_to_approve')">
+                            <span class="o_sa_kpi_icon"><i class="fa fa-inbox"/></span>
+                            <span class="o_sa_kpi_label">Requests to approve</span>
+                            <span class="o_sa_kpi_value" t-esc="k.requests_pending"/>
+                            <span class="o_sa_kpi_sub"><t t-esc="k.requests_transfer"/> in transfer</span>
+                        </button>
+                        <button class="o_sa_kpi o_sa_c_teal" t-on-click="() => this.open('stock_advanced.action_stock_adv_count')">
+                            <span class="o_sa_kpi_icon"><i class="fa fa-barcode"/></span>
+                            <span class="o_sa_kpi_label">Open counts</span>
+                            <span class="o_sa_kpi_value" t-esc="k.counts_open"/>
+                            <span class="o_sa_kpi_sub"><t t-esc="k.counts_to_approve"/> to approve · <t t-esc="k.plans_due"/> plans due</span>
+                        </button>
+                        <button class="o_sa_kpi o_sa_c_slate" t-on-click="() => this.open('stock_advanced.action_stock_adv_dead_stock')">
+                            <span class="o_sa_kpi_icon"><i class="fa fa-archive"/></span>
+                            <span class="o_sa_kpi_label">Dead stock</span>
+                            <span class="o_sa_kpi_value" t-esc="format(k.dead_value)"/>
+                            <span class="o_sa_kpi_sub"><t t-esc="k.dead_lines"/> lines without movement</span>
+                        </button>
+                    </section>
+
+                    <!-- Navigation tiles -->
+                    <section class="o_sa_menu">
+                        <t t-foreach="sections" t-as="section" t-key="section.title">
+                            <div class="o_sa_section">
+                                <h2><i t-attf-class="fa #{section.icon} me-2"/><t t-esc="section.title"/></h2>
+                                <div class="o_sa_tiles">
+                                    <t t-foreach="section.items" t-as="item" t-key="item.action">
+                                        <button t-attf-class="o_sa_tile o_sa_c_#{item.color}" t-on-click="() => this.open(item.action)">
+                                            <span class="o_sa_tile_icon"><i t-attf-class="fa #{item.icon}"/></span>
+                                            <span class="o_sa_tile_text">
+                                                <span class="o_sa_tile_label" t-esc="item.label"/>
+                                                <span class="o_sa_tile_hint" t-esc="item.hint"/>
+                                            </span>
+                                            <span t-if="item.badge" class="o_sa_badge" t-esc="item.badge"/>
+                                            <i class="fa fa-angle-right o_sa_tile_go"/>
+                                        </button>
+                                    </t>
+                                </div>
+                            </div>
+                        </t>
+                        <div t-if="!sections.length" class="o_sa_empty">No menu matches "<t t-esc="state.query"/>".</div>
+                    </section>
+
+                    <!-- Insight panels -->
+                    <section t-if="d.is_user" class="o_sa_panels">
+                        <div class="o_sa_panel o_sa_panel_wide">
+                            <header>
+                                <h3>Stock value by age</h3>
+                                <a href="#" t-on-click.prevent="() => this.open('stock_advanced.action_stock_adv_aging_report')">Details</a>
+                            </header>
+                            <div class="o_sa_bars">
+                                <t t-foreach="d.aging" t-as="b" t-key="b.code">
+                                    <div class="o_sa_bar" t-att-title="format(b.value)">
+                                        <span class="o_sa_bar_val" t-esc="compact(b.value)"/>
+                                        <div class="o_sa_bar_track">
+                                            <div t-attf-class="o_sa_bar_fill o_sa_age_#{b.code}" t-att-style="barStyle(b.value, d.aging)"/>
+                                        </div>
+                                        <span class="o_sa_bar_label" t-esc="b.label"/>
+                                    </div>
+                                </t>
+                            </div>
+                        </div>
+
+                        <div class="o_sa_panel">
+                            <header>
+                                <h3>ABC classes</h3>
+                                <a href="#" t-on-click.prevent="() => this.open('stock_advanced.action_stock_adv_product_abc')">Details</a>
+                            </header>
+                            <div class="o_sa_donut_wrap">
+                                <div class="o_sa_donut" t-att-style="abcDonut">
+                                    <div class="o_sa_donut_hole"><b t-esc="abcTotal"/><small>products</small></div>
+                                </div>
+                                <ul class="o_sa_legend">
+                                    <li t-foreach="d.abc" t-as="c" t-key="c.code">
+                                        <span t-attf-class="o_sa_dot o_sa_abc_#{c.code}"/>
+                                        <b t-esc="c.label"/> <span t-esc="c.count"/>
+                                        <small class="text-muted ms-1" t-esc="compact(c.value)"/>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="o_sa_panel">
+                            <header><h3>Count accuracy (90 days)</h3></header>
+                            <div class="o_sa_gauge_wrap">
+                                <div class="o_sa_gauge" t-att-style="accuracyStyle(k.accuracy)">
+                                    <div class="o_sa_donut_hole">
+                                        <b><t t-if="k.has_accuracy"><t t-esc="k.accuracy"/>%</t><t t-else="">—</t></b>
+                                    </div>
+                                </div>
+                                <div class="o_sa_mini">
+                                    <div><i class="fa fa-clock-o text-danger me-1"/><b t-esc="k.late_pickings"/> late transfers</div>
+                                    <div><i class="fa fa-check-circle text-success me-1"/><b t-esc="k.ready_pickings"/> ready to process</div>
+                                    <div><i class="fa fa-level-up text-info me-1"/><b t-esc="k.overstock"/> overstocked</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="o_sa_panel o_sa_panel_wide">
+                            <header>
+                                <h3>Needs replenishment</h3>
+                                <a href="#" t-on-click.prevent="() => this.open('stock_advanced.action_stock_adv_forecast')">All</a>
+                            </header>
+                            <div t-if="!d.critical.length" class="o_sa_empty"><i class="fa fa-smile-o me-1"/>Nothing to reorder.</div>
+                            <ul t-else="" class="o_sa_list">
+                                <li t-foreach="d.critical" t-as="r" t-key="r.id" t-on-click="() => this.openRecord('stock.adv.forecast', r.id)">
+                                    <span t-attf-class="o_sa_pill o_sa_state_#{r.state}" t-esc="r.state_label"/>
+                                    <span class="o_sa_list_main" t-esc="r.product"/>
+                                    <span class="o_sa_list_meta"><t t-esc="r.warehouse"/> · <t t-esc="Math.round(r.cover)"/> d</span>
+                                    <span class="o_sa_list_qty">+<t t-esc="r.suggested"/> <t t-esc="r.uom"/></span>
+                                </li>
+                            </ul>
+                        </div>
+                    </section>
+
+                    <section class="o_sa_panels">
+                        <div class="o_sa_panel o_sa_panel_wide">
+                            <header>
+                                <h3>My recent requests</h3>
+                                <a href="#" t-on-click.prevent="() => this.open('stock_advanced.action_stock_adv_request_my')">All</a>
+                            </header>
+                            <div t-if="!d.my_requests.length" class="o_sa_empty">
+                                You have no requests yet.
+                                <a href="#" t-on-click.prevent="() => this.newRequest()">Create one</a>
+                            </div>
+                            <ul t-else="" class="o_sa_list">
+                                <li t-foreach="d.my_requests" t-as="r" t-key="r.id" t-on-click="() => this.openRecord('stock.adv.request', r.id)">
+                                    <span t-attf-class="o_sa_pill o_sa_req_#{r.state}" t-esc="r.state_label"/>
+                                    <span class="o_sa_list_main" t-esc="r.name"/>
+                                    <span class="o_sa_list_meta"><t t-esc="r.lines"/> products</span>
+                                    <span class="o_sa_list_qty" t-esc="r.date"/>
+                                </li>
+                            </ul>
+                        </div>
+                    </section>
+                </t>
+            </div>
+        </Layout>
+        </div>
+    </t>
+</templates>

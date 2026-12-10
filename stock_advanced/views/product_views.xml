@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="product_template_form_view_stock_adv" model="ir.ui.view">
+        <field name="name">product.template.form.stock.adv</field>
+        <field name="model">product.template</field>
+        <field name="inherit_id" ref="stock.view_template_property_form"/>
+        <field name="arch" type="xml">
+            <page name="inventory" position="inside">
+                <group string="Classification" name="stock_adv_classification"
+                       invisible="not is_storable or product_variant_count > 1" groups="stock.group_stock_user">
+                    <group>
+                        <field name="stock_adv_abc" widget="badge"
+                               decoration-success="stock_adv_abc == 'a'" decoration-warning="stock_adv_abc == 'b'"/>
+                        <field name="stock_adv_xyz" widget="badge"
+                               decoration-success="stock_adv_xyz == 'x'" decoration-warning="stock_adv_xyz == 'y'"
+                               decoration-danger="stock_adv_xyz == 'z'"/>
+                    </group>
+                    <group>
+                        <field name="stock_adv_daily_usage"/>
+                        <field name="stock_adv_classified_on"/>
+                    </group>
+                </group>
+            </page>
+        </field>
+    </record>
+
+    <record id="product_product_abc_list" model="ir.ui.view">
+        <field name="name">product.product.abc.list</field>
+        <field name="model">product.product</field>
+        <field name="priority">100</field>
+        <field name="arch" type="xml">
+            <list string="ABC / XYZ Analysis" create="0" default_order="stock_adv_usage_value desc">
+                <field name="default_code" optional="show"/>
+                <field name="name"/>
+                <field name="product_template_variant_value_ids" widget="many2many_tags" optional="hide"/>
+                <field name="categ_id" optional="show"/>
+                <field name="stock_adv_abc" widget="badge" decoration-success="stock_adv_abc == 'a'"
+                       decoration-warning="stock_adv_abc == 'b'"/>
+                <field name="stock_adv_xyz" widget="badge" decoration-success="stock_adv_xyz == 'x'"
+                       decoration-warning="stock_adv_xyz == 'y'" decoration-danger="stock_adv_xyz == 'z'"/>
+                <field name="stock_adv_usage_value" sum="Total"/>
+                <field name="stock_adv_daily_usage"/>
+                <field name="qty_available" string="On Hand"/>
+                <field name="uom_id" optional="show"/>
+                <field name="stock_adv_classified_on" optional="hide"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="product_product_abc_pivot" model="ir.ui.view">
+        <field name="name">product.product.abc.pivot</field>
+        <field name="model">product.product</field>
+        <field name="arch" type="xml">
+            <pivot string="ABC / XYZ Matrix">
+                <field name="stock_adv_abc" type="row"/>
+                <field name="stock_adv_xyz" type="col"/>
+                <field name="stock_adv_usage_value" type="measure"/>
+            </pivot>
+        </field>
+    </record>
+
+    <record id="product_product_abc_graph" model="ir.ui.view">
+        <field name="name">product.product.abc.graph</field>
+        <field name="model">product.product</field>
+        <field name="arch" type="xml">
+            <graph string="Consumption Value by ABC Class" type="pie">
+                <field name="stock_adv_abc"/>
+                <field name="stock_adv_usage_value" type="measure"/>
+            </graph>
+        </field>
+    </record>
+
+    <record id="product_product_abc_search" model="ir.ui.view">
+        <field name="name">product.product.abc.search</field>
+        <field name="model">product.product</field>
+        <field name="priority">100</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name" filter_domain="['|', '|', ('default_code', 'ilike', self), ('name', 'ilike', self), ('barcode', 'ilike', self)]"/>
+                <field name="categ_id"/>
+                <filter name="class_a" string="Class A" domain="[('stock_adv_abc', '=', 'a')]"/>
+                <filter name="class_b" string="Class B" domain="[('stock_adv_abc', '=', 'b')]"/>
+                <filter name="class_c" string="Class C" domain="[('stock_adv_abc', '=', 'c')]"/>
+                <separator/>
+                <filter name="class_x" string="X (steady)" domain="[('stock_adv_xyz', '=', 'x')]"/>
+                <filter name="class_y" string="Y (variable)" domain="[('stock_adv_xyz', '=', 'y')]"/>
+                <filter name="class_z" string="Z (irregular)" domain="[('stock_adv_xyz', '=', 'z')]"/>
+                <group>
+                    <filter name="group_abc" string="ABC Class" context="{'group_by': 'stock_adv_abc'}"/>
+                    <filter name="group_xyz" string="XYZ Class" context="{'group_by': 'stock_adv_xyz'}"/>
+                    <filter name="group_categ" string="Category" context="{'group_by': 'categ_id'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_stock_adv_product_abc" model="ir.actions.act_window">
+        <field name="name">ABC / XYZ Analysis</field>
+        <field name="res_model">product.product</field>
+        <field name="view_mode">list,pivot,graph</field>
+        <field name="domain">[('is_storable', '=', True)]</field>
+        <field name="search_view_id" ref="product_product_abc_search"/>
+        <field name="view_ids" eval="[(5, 0, 0),
+            (0, 0, {'view_mode': 'list', 'view_id': ref('product_product_abc_list')}),
+            (0, 0, {'view_mode': 'pivot', 'view_id': ref('product_product_abc_pivot')}),
+            (0, 0, {'view_mode': 'graph', 'view_id': ref('product_product_abc_graph')})]"/>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">No storable products yet</p>
+            <p>Run the classification from the dashboard, or wait for the monthly automatic run.</p>
+        </field>
+    </record>
+</odoo>

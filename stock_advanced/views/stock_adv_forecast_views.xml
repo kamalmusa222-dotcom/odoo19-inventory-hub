@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="stock_adv_forecast_list" model="ir.ui.view">
+        <field name="name">stock.adv.forecast.list</field>
+        <field name="model">stock.adv.forecast</field>
+        <field name="arch" type="xml">
+            <list string="Demand Forecast" create="0" edit="0" delete="0"
+                  decoration-danger="state in ('out', 'critical')" decoration-warning="state == 'reorder'"
+                  decoration-info="state == 'overstock'" decoration-muted="state == 'no_demand'">
+                <header>
+                    <button name="action_apply_orderpoints" type="object" string="Create / Update Reordering Rules"
+                            class="btn-primary" groups="stock.group_stock_manager"/>
+                </header>
+                <field name="product_id"/>
+                <field name="categ_id" optional="hide"/>
+                <field name="warehouse_id" optional="show" groups="stock.group_stock_multi_warehouses"/>
+                <field name="company_id" column_invisible="1"/>
+                <field name="currency_id" column_invisible="1"/>
+                <field name="abc_class" optional="show"/>
+                <field name="xyz_class" optional="hide"/>
+                <field name="qty_on_hand" sum="Total"/>
+                <field name="qty_incoming" optional="hide"/>
+                <field name="qty_outgoing" optional="hide"/>
+                <field name="qty_forecast" optional="show"/>
+                <field name="daily_usage"/>
+                <field name="days_of_cover"/>
+                <field name="lead_days" optional="hide"/>
+                <field name="reorder_point" optional="show"/>
+                <field name="max_qty" optional="hide"/>
+                <field name="suggested_qty"/>
+                <field name="uom_id" optional="show"/>
+                <field name="suggested_value" sum="Total" optional="show"/>
+                <field name="stock_value" sum="Total" optional="hide"/>
+                <field name="state" widget="badge" decoration-danger="state in ('out', 'critical')"
+                       decoration-warning="state == 'reorder'" decoration-success="state == 'ok'"
+                       decoration-info="state == 'overstock'"/>
+                <field name="orderpoint_id" optional="hide"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="stock_adv_forecast_form" model="ir.ui.view">
+        <field name="name">stock.adv.forecast.form</field>
+        <field name="model">stock.adv.forecast</field>
+        <field name="arch" type="xml">
+            <form string="Demand Forecast" create="0" edit="0">
+                <header>
+                    <button name="action_apply_orderpoints" type="object" string="Create / Update Reordering Rule"
+                            class="btn-primary" groups="stock.group_stock_manager" invisible="daily_usage == 0"/>
+                    <field name="state" widget="statusbar"/>
+                </header>
+                <sheet>
+                    <div class="oe_button_box" name="button_box">
+                        <button name="action_open_orderpoints" type="object" class="oe_stat_button" icon="fa-refresh"
+                                invisible="not orderpoint_id" string="Reordering Rule"/>
+                    </div>
+                    <div class="oe_title"><h1><field name="product_id"/></h1></div>
+                    <group>
+                        <group string="Stock">
+                            <field name="warehouse_id"/>
+                            <field name="qty_on_hand"/>
+                            <field name="qty_incoming"/>
+                            <field name="qty_outgoing"/>
+                            <field name="qty_forecast"/>
+                            <field name="uom_id"/>
+                        </group>
+                        <group string="Demand">
+                            <field name="history_days"/>
+                            <field name="qty_consumed"/>
+                            <field name="daily_usage"/>
+                            <field name="days_of_cover"/>
+                            <field name="abc_class"/>
+                            <field name="xyz_class"/>
+                        </group>
+                        <group string="Replenishment">
+                            <field name="lead_days"/>
+                            <field name="safety_days"/>
+                            <field name="reorder_point"/>
+                            <field name="max_qty"/>
+                            <field name="suggested_qty"/>
+                            <field name="currency_id" invisible="1"/>
+                            <field name="suggested_value"/>
+                        </group>
+                        <group>
+                            <field name="orderpoint_id"/>
+                            <field name="computed_on"/>
+                            <field name="company_id" groups="base.group_multi_company"/>
+                        </group>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="stock_adv_forecast_pivot" model="ir.ui.view">
+        <field name="name">stock.adv.forecast.pivot</field>
+        <field name="model">stock.adv.forecast</field>
+        <field name="arch" type="xml">
+            <pivot string="Demand Forecast">
+                <field name="state" type="row"/>
+                <field name="warehouse_id" type="col"/>
+                <field name="suggested_value" type="measure"/>
+            </pivot>
+        </field>
+    </record>
+
+    <record id="stock_adv_forecast_graph" model="ir.ui.view">
+        <field name="name">stock.adv.forecast.graph</field>
+        <field name="model">stock.adv.forecast</field>
+        <field name="arch" type="xml">
+            <graph string="Products by Status" type="bar">
+                <field name="state"/>
+            </graph>
+        </field>
+    </record>
+
+    <record id="stock_adv_forecast_search" model="ir.ui.view">
+        <field name="name">stock.adv.forecast.search</field>
+        <field name="model">stock.adv.forecast</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="product_id"/>
+                <field name="categ_id"/>
+                <field name="warehouse_id"/>
+                <filter name="to_order" string="To Order" domain="[('state', 'in', ('out', 'critical', 'reorder'))]"/>
+                <filter name="out" string="Out of Stock" domain="[('state', '=', 'out')]"/>
+                <filter name="critical" string="Critical" domain="[('state', '=', 'critical')]"/>
+                <filter name="overstock" string="Overstock" domain="[('state', '=', 'overstock')]"/>
+                <filter name="no_demand" string="No Demand" domain="[('state', '=', 'no_demand')]"/>
+                <separator/>
+                <filter name="no_rule" string="Without Reordering Rule" domain="[('orderpoint_id', '=', False)]"/>
+                <filter name="class_a" string="Class A" domain="[('abc_class', '=', 'a')]"/>
+                <group>
+                    <filter name="group_state" string="Status" context="{'group_by': 'state'}"/>
+                    <filter name="group_warehouse" string="Warehouse" context="{'group_by': 'warehouse_id'}"/>
+                    <filter name="group_categ" string="Category" context="{'group_by': 'categ_id'}"/>
+                    <filter name="group_abc" string="ABC Class" context="{'group_by': 'abc_class'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_stock_adv_forecast" model="ir.actions.act_window">
+        <field name="name">Demand Forecast</field>
+        <field name="res_model">stock.adv.forecast</field>
+        <field name="view_mode">list,pivot,graph,form</field>
+        <field name="context">{'search_default_to_order': 1}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">No forecast yet</p>
+            <p>Use "Recompute Forecast" from the dashboard. The forecast is also rebuilt every night.</p>
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="action_stock_adv_dashboard" model="ir.actions.client">
+        <field name="name">Inventory Hub</field>
+        <field name="tag">stock_advanced.dashboard</field>
+    </record>
+</odoo>

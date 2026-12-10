@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="ir_cron_stock_adv_forecast" model="ir.cron">
+        <field name="name">Advanced Inventory: rebuild demand forecast</field>
+        <field name="model_id" ref="model_stock_adv_forecast"/>
+        <field name="state">code</field>
+        <field name="code">model._cron_stock_adv_forecast()</field>
+        <field name="user_id" ref="base.user_root"/>
+        <field name="interval_number">1</field>
+        <field name="interval_type">days</field>
+    </record>
+    <record id="ir_cron_stock_adv_cycle_plans" model="ir.cron">
+        <field name="name">Advanced Inventory: generate due cycle counts</field>
+        <field name="model_id" ref="model_stock_adv_cycle_plan"/>
+        <field name="state">code</field>
+        <field name="code">model._cron_stock_adv_cycle_plans()</field>
+        <field name="user_id" ref="base.user_root"/>
+        <field name="interval_number">1</field>
+        <field name="interval_type">days</field>
+    </record>
+    <record id="ir_cron_stock_adv_classify" model="ir.cron">
+        <field name="name">Advanced Inventory: ABC/XYZ classification</field>
+        <field name="model_id" ref="product.model_product_product"/>
+        <field name="state">code</field>
+        <field name="code">model._cron_stock_adv_classify()</field>
+        <field name="user_id" ref="base.user_root"/>
+        <field name="interval_number">1</field>
+        <field name="interval_type">months</field>
+    </record>
+</odoo>
